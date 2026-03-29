@@ -95,10 +95,6 @@ Pour un environnement de production avec TypeScript, consultez le [template Reac
 
 Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
 
-## 📄 Licence
-
-Ce projet est sous licence MIT.
-
 ## 📧 Contact
 
 Pour toute question, veuillez contacter : montassartayachi2002@gmail.com
